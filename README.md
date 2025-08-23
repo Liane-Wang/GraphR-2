@@ -10,7 +10,7 @@ Due to GitHub space limitations, the complete data and models will be made avail
 1. Set up Freebase database
 > Freebase database set up can refer to this [link](https://github.com/DataArcTech/ToG/tree/main/Freebase)
 2. Sampling your own subgraphs
-3. Running code for each graph algorithm in the file data_gen 
+3. Running code for each graph algorithm in the file GraphR-2_Data 
 
 ## **Quick Start**
 
