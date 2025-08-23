@@ -1,8 +1,8 @@
 # GraphR$^2$: A Hierarchical Learning Framework for Generalizable Graph Reasoning in LLMs Driven by MPC Complexity Alignment
 
-``` 
+
 Due to GitHub space limitations, the complete data and models will be made available for download via a link after publication.
-```
+
 
 ## **Your Own GraphR$^2$-data Generation**
 
