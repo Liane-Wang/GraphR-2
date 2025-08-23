@@ -1,1 +1,14 @@
-# GraphR-2
+# $GraphR^2$: A Hierarchical Learning Framework for Generalizable Graph Reasoning in LLMs Driven by MPC Complexity Alignment
+
+''' 
+Due to GitHub space limitations, the complete data and models will be made available for download via a link after publication.
+'''
+
+## Data
+
+1. Set up Freebase database
+'''
+Freebase database set up can refer to this link. [https://github.com/DataArcTech/ToG/tree/main/Freebase]
+'''
+2. Sampling your own subgraphs
+3. Running code for each graph algorithm in the file data_gen 
