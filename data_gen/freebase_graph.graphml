@@ -1,0 +1,463 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d0" for="node" attr.name="id" attr.type="string"/>
+<graph edgedefault="directed"><node id="Barack Obama">
+  <data key="d0">m.02mjmr</data>
+</node>
+<node id="Dreams from My Father">
+  <data key="d0">m.0dj_22</data>
+</node>
+<node id="The Audacity of Hope">
+  <data key="d0">m.0262vrv</data>
+</node>
+<node id="Dreams from my father">
+  <data key="d0">m.04w0p6c</data>
+</node>
+<node id="The audacity of hope">
+  <data key="d0">m.04vcf2h</data>
+</node>
+<node id="Dreams from My Father (Random House Large Print (Hardcover))">
+  <data key="d0">m.04w0p72</data>
+</node>
+<node id="Barack Obama in His Own Words">
+  <data key="d0">m.04ym9_y</data>
+</node>
+<node id="Change we can believe in">
+  <data key="d0">m.04ypq2s</data>
+</node>
+<node id="The Audacity of Hope: Thoughts on Reclaiming the American Dream">
+  <data key="d0">m.028y44y</data>
+</node>
+<node id="Poetics of Paradigm Dancing in the 2012 Presidential Election Campaign">
+  <data key="d0">m.0k04wpc</data>
+</node>
+<node id="Dancing to the Paradigm Rhythms of Change in Action">
+  <data key="d0">m.0k2_60j</data>
+</node>
+<node id="The River of Winged Dreams">
+  <data key="d0">m.0bgbhch</data>
+</node>
+<node id="Barack Obama Extends Historical Legacy &quot;Astride the Promise of Change&quot;">
+  <data key="d0">m.0bjbmz1</data>
+</node>
+<node id="Posted Perspectives on America's 2012 Presidential Election (Part 1)">
+  <data key="d0">m.0nb9674</data>
+</node>
+<node id="President Barack Obama and the Message Beyond the Photograph">
+  <data key="d0">m.0gnm9v8</data>
+</node>
+<node id="The Case Against Barack Obama: The Unlikely Rise and Unexamined Agenda of the Media's Favorite Candidate">
+  <data key="d0">m.04jch1n</data>
+</node>
+<node id="Countdown of 10 Great Moments in 2010 Part 7 Barack Obama and The NUL">
+  <data key="d0">m.0g4qdpr</data>
+</node>
+<node id="Countdown of 10 Amazing Moments from the Year 2011: No. 2 President Obama">
+  <data key="d0">m.0hp8ch6</data>
+</node>
+<node id="Dear James Baldwin (in lieu of Dear Barack Obama)">
+  <data key="d0">m.0hj91lf</data>
+</node>
+<node id="Poem for a President: Midnight Flight of the Poetry Angels">
+  <data key="d0">m.0pxy_td</data>
+</node>
+<node id="A Writer's Journey to Selma, Alabama">
+  <data key="d0">m.012nxlgg</data>
+</node>
+<node id="Why Race Mattered in Barack Obama's Re-election">
+  <data key="d0">m.0ngrr35</data>
+</node>
+<node id="Report on 2011 International Year Part 6: Day to End Racism">
+  <data key="d0">m.0gh522z</data>
+</node>
+<node id="Game Change">
+  <data key="d0">m.09tm4sh</data>
+</node>
+<node id="What Death of Osama Bin Laden Indicates About Barack Obama's Leadership">
+  <data key="d0">m.0gllw3x</data>
+</node>
+<node id="Notebook on Black History Month 2012 (Part 1): Carter G. Woodson and Company">
+  <data key="d0">m.0h_2gll</data>
+</node>
+<node id="The Obama Nation">
+  <data key="d0">m.04gkjd6</data>
+</node>
+<node id="A Bound Man">
+  <data key="d0">m.04w5znp</data>
+</node>
+<node id="Daniel Podgaichenko">
+  <data key="d0">m.0_h8_0l</data>
+</node>
+<node id="Obama Anak Menteng">
+  <data key="d0">m.0bx_4p9</data>
+</node>
+<node id="BarackObama">
+  <data key="d0">m.0z1zxr0</data>
+</node>
+<node id="As for our common defense, we reject as false the choice between our safety and our ideals.">
+  <data key="d0">m.05bqxqm</data>
+</node>
+<node id="Starting today, we must pick ourselves up, dust ourselves off, and begin again the work of remaking America.">
+  <data key="d0">m.05bqhwd</data>
+</node>
+<node id="On this day, we gather because we have chosen hope over fear, unity of purpose over conflict and discord.">
+  <data key="d0">m.05bqxmz</data>
+</node>
+<node id="Democracy demands that the religiously motivated translate their concerns into universal, rather than religion-specific, values.">
+  <data key="d0">m.02nqj7m</data>
+</node>
+<node id="A good GI bill would increase the recruit pool.">
+  <data key="d0">m.045m6gm</data>
+</node>
+<node id="Just give it a try">
+  <data key="d0">m.045m78z</data>
+</node>
+<node id="I don't oppose all wars. What I am opposed to is a dumb war. What I am opposed to is a rash war.">
+  <data key="d0">m.04lkz0l</data>
+</node>
+<node id="If you're walking down the right path and you're willing to keep walking, eventually you'll make progress.">
+  <data key="d0">m.04lkz0p</data>
+</node>
+<node id="Issues are never simple. One thing I'm proud of is that very rarely will you hear me simplify the issues.">
+  <data key="d0">m.04lkz0s</data>
+</node>
+<node id="My job is not to represent Washington to you, but to represent you to Washington.">
+  <data key="d0">m.04lkz0w</data>
+</node>
+<node id="My parents shared not only an improbable love, they shared an abiding faith in the possibilities of this nation. They would give me an African name, Barack, or blessed, believing that in a tolerant America your name is no barrier to success.">
+  <data key="d0">m.04lkz0z</data>
+</node>
+<node id="Today we are engaged in a deadly global struggle for those who would intimidate, torture, and murder people for exercising the most basic freedoms. If we are to win this struggle and spread those freedoms, we must keep our own moral compass pointed in a true direction.">
+  <data key="d0">m.04lkz14</data>
+</node>
+<node id="Yes we can!">
+  <data key="d0">m.04s_lpn</data>
+</node>
+<node id="Why can't I just eat my waffle?">
+  <data key="d0">m.04t01pn</data>
+</node>
+<node id="There are patriots who opposed the war in Iraq and there are patriots who supported the war in Iraq. We are one people, all of us pledging allegiance to the stars and stripes, all of us defending the United States of America.">
+  <data key="d0">m.04t01zd</data>
+</node>
+<node id="The fact that my 15 minutes of fame has extended a little longer than 15 minutes is somewhat surprising to me and completely baffling to my wife.">
+  <data key="d0">m.04t027c</data>
+</node>
+<node id="People of Berlin - people of the world - this is our moment. This is our time.">
+  <data key="d0">m.04t027z</data>
+</node>
+<node id="No one is pro-abortion.">
+  <data key="d0">m.04t047w</data>
+</node>
+<node id="Money is not the only answer, but it makes a difference.">
+  <data key="d0">m.04t3lln</data>
+</node>
+<node id="We need to internalize this idea of excellence. Not many folks spend a lot of time trying to be excellent.">
+  <data key="d0">m.04t3q05</data>
+</node>
+<node id="Barack Obama 2004 US Senate Campaign">
+  <data key="d0">m.05gmrfx</data>
+</node>
+<node id="Barack Obama presidential primary campaign, 2008">
+  <data key="d0">m.0282m15</data>
+</node>
+<node id="Barack Obama 1996 Illinois Senate Campaign">
+  <data key="d0">m.05gmrgl</data>
+</node>
+<node id="Barack Obama presidential campaign, 2012">
+  <data key="d0">m.0gk_h41</data>
+</node>
+<node id="White House Situation Room during Operation Neptune's Spear">
+  <data key="d0">m.0glyh58</data>
+</node>
+<node id="Barack Obama &quot;Hope&quot; poster">
+  <data key="d0">m.05c3l59</data>
+</node>
+<node id="Hope">
+  <data key="d0">m.04svkk2</data>
+</node>
+<node id="Vote">
+  <data key="d0">m.04t5hkx</data>
+</node>
+<node id="Change">
+  <data key="d0">m.04t5hl2</data>
+</node>
+<node id="Legacy">
+  <data key="d0">m.0k7wqny</data>
+</node>
+<node id="Looking To The Future">
+  <data key="d0">m.0kwt1gb</data>
+</node>
+<node id="Bright Skylark Literary Productions">
+  <data key="d0">m.0bj7hwy</data>
+</node>
+<node id="9780517194119">
+  <data key="d0">m.0784lxq</data>
+</node>
+<node id="Book Edition">
+  <data key="d0">m.01xryw5</data>
+</node>
+<node id="Hardcover">
+  <data key="d0">m.023rr3</data>
+</node>
+<node id="9780307237705">
+  <data key="d0">m.077l149</data>
+</node>
+<node id="Paperback">
+  <data key="d0">m.01jm4n</data>
+</node>
+<node id="Three Rivers Press">
+  <data key="d0">m.02z5z6z</data>
+</node>
+<node id="New York City">
+  <data key="d0">m.02_286</data>
+</node>
+<node id="9780812923438">
+  <data key="d0">m.077t83k</data>
+</node>
+<node id="9781847670915">
+  <data key="d0">m.077q3ns</data>
+</node>
+<node id="9781400082773">
+  <data key="d0">m.077935p</data>
+</node>
+<edge source="Barack Obama" target="Dreams from My Father">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="The Audacity of Hope">
+  <data key="d1">book.author.book_editions_published</data>
+</edge>
+<edge source="Barack Obama" target="Dreams from my father">
+  <data key="d1">book.author.book_editions_published</data>
+</edge>
+<edge source="Barack Obama" target="The audacity of hope">
+  <data key="d1">book.author.book_editions_published</data>
+</edge>
+<edge source="Barack Obama" target="Dreams from My Father (Random House Large Print (Hardcover))">
+  <data key="d1">book.author.book_editions_published</data>
+</edge>
+<edge source="Barack Obama" target="Barack Obama in His Own Words">
+  <data key="d1">book.author.book_editions_published</data>
+</edge>
+<edge source="Barack Obama" target="Change we can believe in">
+  <data key="d1">book.author.book_editions_published</data>
+</edge>
+<edge source="Barack Obama" target="The Audacity of Hope: Thoughts on Reclaiming the American Dream">
+  <data key="d1">book.author.book_editions_published</data>
+</edge>
+<edge source="Barack Obama" target="Poetics of Paradigm Dancing in the 2012 Presidential Election Campaign">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Dancing to the Paradigm Rhythms of Change in Action">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="The River of Winged Dreams">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Barack Obama Extends Historical Legacy &quot;Astride the Promise of Change&quot;">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Posted Perspectives on America's 2012 Presidential Election (Part 1)">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="President Barack Obama and the Message Beyond the Photograph">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="The Case Against Barack Obama: The Unlikely Rise and Unexamined Agenda of the Media's Favorite Candidate">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Countdown of 10 Great Moments in 2010 Part 7 Barack Obama and The NUL">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Countdown of 10 Amazing Moments from the Year 2011: No. 2 President Obama">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Dear James Baldwin (in lieu of Dear Barack Obama)">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Poem for a President: Midnight Flight of the Poetry Angels">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="A Writer's Journey to Selma, Alabama">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Why Race Mattered in Barack Obama's Re-election">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Report on 2011 International Year Part 6: Day to End Racism">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Game Change">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="What Death of Osama Bin Laden Indicates About Barack Obama's Leadership">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Notebook on Black History Month 2012 (Part 1): Carter G. Woodson and Company">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="The Obama Nation">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="A Bound Man">
+  <data key="d1">book.book_subject.works</data>
+</edge>
+<edge source="Barack Obama" target="Daniel Podgaichenko">
+  <data key="d1">celebrities.celebrity.celebrity_friends</data>
+</edge>
+<edge source="Barack Obama" target="Obama Anak Menteng">
+  <data key="d1">film.film_subject.films</data>
+</edge>
+<edge source="Barack Obama" target="BarackObama">
+  <data key="d1">internet.blogger.blog</data>
+</edge>
+<edge source="Barack Obama" target="As for our common defense, we reject as false the choice between our safety and our ideals.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Starting today, we must pick ourselves up, dust ourselves off, and begin again the work of remaking America.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="On this day, we gather because we have chosen hope over fear, unity of purpose over conflict and discord.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Democracy demands that the religiously motivated translate their concerns into universal, rather than religion-specific, values.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="A good GI bill would increase the recruit pool.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Just give it a try">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="I don't oppose all wars. What I am opposed to is a dumb war. What I am opposed to is a rash war.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="If you're walking down the right path and you're willing to keep walking, eventually you'll make progress.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Issues are never simple. One thing I'm proud of is that very rarely will you hear me simplify the issues.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="My job is not to represent Washington to you, but to represent you to Washington.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="My parents shared not only an improbable love, they shared an abiding faith in the possibilities of this nation. They would give me an African name, Barack, or blessed, believing that in a tolerant America your name is no barrier to success.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Today we are engaged in a deadly global struggle for those who would intimidate, torture, and murder people for exercising the most basic freedoms. If we are to win this struggle and spread those freedoms, we must keep our own moral compass pointed in a true direction.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Yes we can!">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Why can't I just eat my waffle?">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="There are patriots who opposed the war in Iraq and there are patriots who supported the war in Iraq. We are one people, all of us pledging allegiance to the stars and stripes, all of us defending the United States of America.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="The fact that my 15 minutes of fame has extended a little longer than 15 minutes is somewhat surprising to me and completely baffling to my wife.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="People of Berlin - people of the world - this is our moment. This is our time.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="No one is pro-abortion.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Money is not the only answer, but it makes a difference.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="We need to internalize this idea of excellence. Not many folks spend a lot of time trying to be excellent.">
+  <data key="d1">people.person.quotations</data>
+</edge>
+<edge source="Barack Obama" target="Barack Obama 2004 US Senate Campaign">
+  <data key="d1">government.politician.election_campaigns</data>
+</edge>
+<edge source="Barack Obama" target="Barack Obama presidential primary campaign, 2008">
+  <data key="d1">government.politician.election_campaigns</data>
+</edge>
+<edge source="Barack Obama" target="Barack Obama 1996 Illinois Senate Campaign">
+  <data key="d1">government.politician.election_campaigns</data>
+</edge>
+<edge source="Barack Obama" target="Barack Obama presidential campaign, 2012">
+  <data key="d1">government.politician.election_campaigns</data>
+</edge>
+<edge source="Barack Obama" target="White House Situation Room during Operation Neptune's Spear">
+  <data key="d1">visual_art.art_subject.artwork_on_the_subject</data>
+</edge>
+<edge source="Barack Obama" target="Barack Obama &quot;Hope&quot; poster">
+  <data key="d1">visual_art.art_subject.artwork_on_the_subject</data>
+</edge>
+<edge source="Barack Obama" target="Hope">
+  <data key="d1">visual_art.art_subject.artwork_on_the_subject</data>
+</edge>
+<edge source="Barack Obama" target="Vote">
+  <data key="d1">visual_art.art_subject.artwork_on_the_subject</data>
+</edge>
+<edge source="Barack Obama" target="Change">
+  <data key="d1">visual_art.art_subject.artwork_on_the_subject</data>
+</edge>
+<edge source="Barack Obama" target="Legacy">
+  <data key="d1">visual_art.art_subject.artwork_on_the_subject</data>
+</edge>
+<edge source="Barack Obama" target="Looking To The Future">
+  <data key="d1">visual_art.art_subject.artwork_on_the_subject</data>
+</edge>
+<edge source="Barack Obama" target="Bright Skylark Literary Productions">
+  <data key="d1">visual_art.art_subject.artwork_on_the_subject</data>
+</edge>
+<edge source="Dreams from My Father" target="Barack Obama">
+  <data key="d1">book.book_edition.author_editor</data>
+</edge>
+<edge source="Dreams from My Father" target="9780517194119">
+  <data key="d1">book.book_edition.isbn</data>
+</edge>
+<edge source="Dreams from My Father" target="Book Edition">
+  <data key="d1">common.topic.notable_types</data>
+</edge>
+<edge source="Dreams from My Father" target="Hardcover">
+  <data key="d1">book.book_edition.binding</data>
+</edge>
+<edge source="Dreams from My Father" target="Dreams from My Father">
+  <data key="d1">book.book_edition.book</data>
+</edge>
+<edge source="Dreams from My Father" target="9781400082773">
+  <data key="d1">book.book_edition.isbn</data>
+</edge>
+<edge source="The Audacity of Hope" target="Barack Obama">
+  <data key="d1">book.book_edition.author_editor</data>
+</edge>
+<edge source="The Audacity of Hope" target="9780307237705">
+  <data key="d1">book.book_edition.isbn</data>
+</edge>
+<edge source="The Audacity of Hope" target="Book Edition">
+  <data key="d1">common.topic.notable_types</data>
+</edge>
+<edge source="The Audacity of Hope" target="Paperback">
+  <data key="d1">book.book_edition.binding</data>
+</edge>
+<edge source="The Audacity of Hope" target="The Audacity of Hope">
+  <data key="d1">book.book_edition.book</data>
+</edge>
+<edge source="The Audacity of Hope" target="Three Rivers Press">
+  <data key="d1">book.book_edition.publisher</data>
+</edge>
+<edge source="Dreams from my father" target="New York City">
+  <data key="d1">book.book_edition.place_of_publication</data>
+</edge>
+<edge source="Dreams from my father" target="Barack Obama">
+  <data key="d1">book.book_edition.author_editor</data>
+</edge>
+<edge source="Dreams from my father" target="9780812923438">
+  <data key="d1">book.book_edition.isbn</data>
+</edge>
+<edge source="Dreams from my father" target="Book Edition">
+  <data key="d1">common.topic.notable_types</data>
+</edge>
+<edge source="Dreams from my father" target="Dreams from My Father">
+  <data key="d1">book.book_edition.book</data>
+</edge>
+<edge source="Dreams from my father" target="9781847670915">
+  <data key="d1">book.book_edition.isbn</data>
+</edge>
+</graph></graphml>
