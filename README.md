@@ -1,6 +1,6 @@
 # GraphR²: A Hierarchical Learning Framework for Generalizable Graph Reasoning in LLMs Driven by MPC Complexity Alignment
 
-Towards advancing LLMs’ ability to understand graph structures and generalize these skills to real-world reasoning tasks remains an open challenge.
+Towards advancing LLMs’ ability to understand graph structures and generalize this reasoning ability to unseen graph tasks and real-world reasoning tasks.
 
 This paper proposed **GraphR²**: a hierarchical learning framework for generalizable graph reasoning in LLMs driven by massively parallel computations (MPC) complexity alignment. Specifically, we:
 
