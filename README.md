@@ -13,7 +13,9 @@ This paper proposed **GraphR²**: a hierarchical learning framework for generali
 
 We release the codes, datasets, and trained graph reasoning LLMs in this project.
 
-![GraphR² Framework](fig/pipline.pdf)
+## **GraphR² Framework**
+
+![GraphR² Framework](fig/pipline.jpg)
 
 ## **Usage & Download**
 Our checkpoints and dataset are available at HuggingFace. You can directly download them according to the following links:
