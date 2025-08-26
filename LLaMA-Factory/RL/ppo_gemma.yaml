@@ -1,0 +1,52 @@
+### model
+model_name_or_path: saves/graph_reasoning/gemma-2-9b-it/full/sft/l2-based-l1
+reward_model: http://localhost:8001/reward
+reward_model_type: api
+trust_remote_code: true
+use_fast_tokenizer: true
+
+deepspeed: examples/deepspeed/ds_z3_config.json
+### method
+stage: ppo
+do_train: true
+#finetuning_type: full
+save_safetensors: False
+finetuning_type: lora
+lora_rank: 8
+lora_target: q_proj,v_proj
+### dataset
+dataset: l3_search
+template: gemma
+cutoff_len: 8192
+#max_samples: 1000
+overwrite_cache: true
+preprocessing_num_workers: 8
+dataloader_num_workers: 4
+
+### output
+output_dir: PPO_gemma/saves
+logging_steps: 100
+save_steps: 2
+plot_loss: true
+overwrite_output_dir: true
+report_to: none  # choices: [none, wandb, tensorboard, swanlab, mlflow]
+
+### train
+per_device_train_batch_size: 1
+ppo_buffer_size: 1
+gradient_accumulation_steps: 4
+learning_rate: 1.0e-5
+num_train_epochs: 10.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+### generate
+max_length: 15000
+#max_new_tokens: 8192
+top_k: 0
+top_p: 0.9
+seed: 42
+
+forced_eos_token_id: 107
+#export_legacy_format: True
