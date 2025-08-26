@@ -18,14 +18,14 @@ We release the codes, datasets, and trained graph reasoning LLMs in this project
 ## **Usage & Download**
 Our checkpoints and dataset are available at HuggingFace. You can directly download them according to the following links:
 
-**🤖 Models**
+**🤖 GraphR²-LLM (Models)**
 
-**📑 Datasets**
+**📑 GraphR²-Data (Datasets)**
 
 Due to GitHub space limitations, the complete data and models will be made available for download via an alternative link after publication.
 
 
-## **Your Own GraphR²-data Generation**
+## **Your Own GraphR²-Data Generation**
 
 
 1. Set up Freebase database
