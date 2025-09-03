@@ -25,17 +25,11 @@ Our checkpoints and dataset are available at HuggingFace. You can directly downl
 **📑 GraphR²-Data (Datasets)**
 
 *Due to GitHub space limitations, the complete data and models will be made available for download via an alternative link after publication.*
-*Some sample results are listed in [File](Eval/pipeline_result/Samples/)
+(*Some sample results are listed in [File](Eval/pipeline_result/Samples/))
 ## **Results** 
 ![Results](fig/result1.png)
 
-## **Your Own GraphR²-Data Generation**
 
-
-1. Set up Freebase database
-> Freebase database set up can refer to this [link](https://github.com/DataArcTech/ToG/tree/main/Freebase)
-2. Sampling your own subgraphs
-3. Running code for each graph algorithm in the file GraphR-2_Data 
 
 ## **Quick Start**
 
@@ -57,3 +51,11 @@ python local_eva_aggreagation.py  --input_dir ${inference_result_dir} --model_na
 python Eval/eva_aggregation.py  --input_dir ${inference_result_dir} --model_name GraphR2 --output_dir "./eva_result"
 ```
 *Please check details for inference and evaluation pipline in [README](Eval/READEME.md)*
+
+## **Your Own GraphR²-Data Generation**
+
+
+1. Set up Freebase database
+> Freebase database set up can refer to this [link](https://github.com/DataArcTech/ToG/tree/main/Freebase)
+2. Sampling your own subgraphs
+3. Running code for each graph algorithm in the file GraphR-2_Data 
