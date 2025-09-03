@@ -40,7 +40,7 @@ Our checkpoints and dataset are available at HuggingFace. You can directly downl
 ## **Quick Start**
 
 ### Initialization
-```
+```shell
 git clone 
 conda create --name graphR2 --file requirements.txt
 conda activate graphR2
