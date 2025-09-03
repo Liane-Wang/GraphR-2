@@ -179,5 +179,5 @@ generated_predictions.jsonl
 predictions_score.json
 
 *.json
-*.jsonl
+
 *.csv
