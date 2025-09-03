@@ -1,0 +1,10 @@
+2025-09-01 21:32:30 - Result saved to ./pipeline_result_qwen3/qwen3/l3/evaluation/detail_maximum_clique_results_Result_Qwen_Qwen3-14B_maximum_clique.jsonl
+L3 task maximum_clique, size pred_labels: 100
+valid_item list:[True, False, False, False, True, True, False, False, False, False, True, False, False, True, True, True, False, False, True, True, False, True, False, True, True, True, True, True, False, True, True, False, False, True, True, True, False, True, False, True, True, True, False, True, False, False, False, True, False, True, True, True, True, False, False, True, True, False, True, True, False, False, False, False, True, False, True, True, False, False, True, False, False, True, False, False, True, True, True, True, False, False, True, True, False, True, True, True, True, False, False, False, False, True, False, True, True, False, True, True]
+
+identifier_count:100
+llm_node_count:698
+correct_node:610
+ground_truth_node:771
+valid_count:54, invalid_count:46
+correct_node_sample_count:47

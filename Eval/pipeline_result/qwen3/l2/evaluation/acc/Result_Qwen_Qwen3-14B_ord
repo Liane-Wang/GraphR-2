@@ -1,0 +1,7 @@
+2025-09-01 21:32:34 - Task:ord, Test file:/hpc2hdd/home/pguo657/liane/GFM_LF/data/result/qwen3/aggregation/Result_Qwen_Qwen3-14B_ord.jsonl
+identifier:ord
+size pred_labels: 100
+identifier_count:100
+Invalid Extract Count:0
+ACC: 0.96
+

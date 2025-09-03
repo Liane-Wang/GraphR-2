@@ -8,9 +8,6 @@ from tqdm import tqdm
 import os
 
 logger = get_logger(__name__)
-
-
-
 def extract_result_count(json_id, text, ground_truth, args):
     marker = "Final Answer"
     with_llm = False
@@ -19,7 +16,7 @@ def extract_result_count(json_id, text, ground_truth, args):
     elif marker.lower() in text:
         split_result = text.split(marker.lower(), 1)[1]
     else:
-        split_result = str(text.split("\n")[-3:]) # 取最后3行
+        split_result = str(text.split("\n")[-3:])
         logger.warning(f"Could not find {marker} , extract the last Three lines:{split_result}")
         logger.debug(f"Original Text:{text}")
     
@@ -56,8 +53,7 @@ if __name__ == "__main__":
     graph_data_result = args.test_file
     
     valid_identifier = ["degree_count", "edges_count","node_count"]
-    # assert args.identifier in valid_identifier, f"Seperate key:{args.identifier} is not in valid key list {str(valid_identifier)}"
-    
+
     pred_labels = []
     result_distribution = {}
     cost_time = {}
@@ -80,12 +76,9 @@ if __name__ == "__main__":
                     continue
             source_identifier = line_json["task"]
 
-            # assert args.identifier == source_identifier, f"args.identifier[{args.identifier}] is not match with source_identifier[{source_identifier}]!"
-            # 结果分布
             result_distribution.setdefault(source_identifier,[])
 
             llm_result = extract_result_count(index, llm_answer_text,ground_truth_answer, args)
-            # pred_labels.append(pred_label)
             logger.debug("LLM rsp count:",llm_result)
             logger.debug("Ground truth:",ground_truth_answer)
 
@@ -133,9 +126,9 @@ if __name__ == "__main__":
             cf.write(f"{args.test_file}\n{identifier}: {identifier},\n size pred_labels: {len(pred_labels)}\n ACC: {sum(pred_labels)/len(pred_labels)}\n" + "\n\n")
             
         with open(acc_file, "a", encoding="utf-8") as cf:
-            # cf.write(json.dumps(f"{output_prefix} \nAvg ACC:{sum(avg_acc)/len(avg_acc)}\n", ensure_ascii=False) + "\n\n")
             if avg_cost_time:
-                cf.write(f"Average Cost_time:{sum(avg_cost_time)/len(avg_cost_time)}" + "\n\n")
+                # cf.write(f"Average Cost_time:{sum(avg_cost_time)/len(avg_cost_time)}" + "\n\n")
+                pass
                 
     correct_file = f"correct_results_{output_prefix}.jsonl"
     incorrect_file = f"incorrect_results_{output_prefix}.jsonl"
