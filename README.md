@@ -25,7 +25,7 @@ Our checkpoints and dataset are available at HuggingFace. You can directly downl
 **📑 GraphR²-Data (Datasets)**
 
 *Due to GitHub space limitations, the complete data and models will be made available for download via an alternative link after publication.*
-*Some sample results are list in [File](Eval/pipeline_result/Samples/)
+*Some sample results are listed in [File](Eval/pipeline_result/Samples/)
 ## **Results** 
 ![Results](fig/result1.png)
 
