@@ -1,6 +1,0 @@
-2025-09-01 21:32:33 - Task:node_count, Test file:/hpc2hdd/home/pguo657/liane/GFM_LF/data/result/qwen3/aggregation/Result_Qwen_Qwen3-14B_node_count.jsonl
-identifier:node_count
-size pred_labels: 100
-Invalid Extract Count:3
-ACC: 0.7835051546391752
-

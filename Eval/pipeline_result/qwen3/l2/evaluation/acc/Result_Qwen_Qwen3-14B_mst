@@ -1,7 +1,0 @@
-2025-09-01 21:32:27 - Task:mst, Test file:/hpc2hdd/home/pguo657/liane/GFM_LF/data/result/qwen3/aggregation/Result_Qwen_Qwen3-14B_mst.jsonl
-identifier:mst
-size pred_labels: 104
-identifier_count:104
-Invalid Extract Count:93
-ACC: 1.0
-

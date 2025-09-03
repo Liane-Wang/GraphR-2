@@ -1,8 +1,0 @@
-2025-09-01 21:32:28 - L2 task Type:sssp Test file:/hpc2hdd/home/pguo657/liane/GFM_LF/data/result/qwen3/aggregation/Result_Qwen_Qwen3-14B_sssp.jsonl
-ground_truth_node_count:2263	wrong_node_count:46	right_node_count:1628
-
-identifier_count:100
-full Acc: 0.370000
-SSSP Avg ACC (valid only): 0.857552
-SSSP Avg ACC (all): 0.668891
-Item statistic valid_count:78, invalid_count:22
