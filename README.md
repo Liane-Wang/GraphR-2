@@ -39,8 +39,21 @@ Our checkpoints and dataset are available at HuggingFace. You can directly downl
 
 ## **Quick Start**
 
+### Initialization
 ```
 git clone 
 conda create --name graphR2 --file requirements.txt
 conda activate graphR2
 ```
+### Local Inference
+
+```shell
+cd Eval/old
+python local_eva_aggreagation.py  --input_dir ${inference_result_dir} --model_name GraphR2 --output_dir "./eva_result"
+```
+
+### Evaluation Pipline
+```python
+python Eval/eva_aggregation.py  --input_dir ${inference_result_dir} --model_name GraphR2 --output_dir "./eva_result"
+```
+*Please check details for inference and evaluation pipline in [README](https://github.com/Liane-Wang/GraphR-2/blob/main/Eval/READEME.md)*
