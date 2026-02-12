@@ -1,4 +1,4 @@
-# GraphR^2 Dataset Construction Guide
+# GraphR^2 Benchmark Construction Guide
 
 This folder contains scripts and artifacts for building graph reasoning datasets (from Freebase subgraphs and synthetic graph tasks). Data is organized into three difficulty levels (L1/L2/L3), covering basic counting, classic graph algorithms, and NP-hard problems. This document explains sources, construction pipelines, output formats, and how to run them.
 
