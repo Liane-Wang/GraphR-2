@@ -22,6 +22,7 @@ Our checkpoints and dataset are available at HuggingFace. You can directly downl
 
 **🤖 GraphR²-LLM**
 (Models)
+
 **📑 GraphR²-Benchmark**
 
 *Due to GitHub space limitations, the complete data and models will be made available for download via an alternative link after publication.*
