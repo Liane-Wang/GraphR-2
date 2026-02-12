@@ -57,7 +57,7 @@ def find_min_vertex_cover_with_log(G):
     # 6. Final answer
     # Note: JSON-serializing sorted lists for readability
 
-
+ 
     return all_covers, len(all_covers[0]),"\n".join(logs)
 
 
