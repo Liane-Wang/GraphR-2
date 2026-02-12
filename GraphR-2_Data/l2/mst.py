@@ -196,7 +196,7 @@ def evaluate_mst(freebase_undirected_graph, mst_edges):
         T.add_edge(u, v, weight=w)
 
     if not (nx.is_tree(T) and set(T.nodes)==set(freebase_undirected_graph.nodes)):
-        print("❌   The generated edges do not form a valid spanning tree.")
+        print("  The generated edges do not form a valid spanning tree.")
         exit()
 
     w_T   = sum(d['weight'] for _,_,d in T.edges(data=True))
@@ -205,9 +205,9 @@ def evaluate_mst(freebase_undirected_graph, mst_edges):
 
     if w_T == w_mst:
         return True
-        print("✅ ")
+        print("True ")
     else:
-        print("❌ ")
+        print("False ")
         return False
 
 
@@ -310,7 +310,7 @@ from multiprocessing import Pool
 DATA_DIR = ""
 paths = glob.glob(f"{DATA_DIR}/graphs_*.json")
 # for graph_i in tqdm(range(4634),desc="Processing graphs", unit="graph"):
-#     graph_path = "/hpc2hdd/home/pguo657/liane/GFM_LF/data/KG/datasets/graphs/graph_"+ str(graph_i) + ".json"
+#     graph_path = "/data/KG/datasets/graphs/graph_"+ str(graph_i) + ".json"
 
 with Pool() as pool:
     batched = pool.map(process_graph_decision, paths)
