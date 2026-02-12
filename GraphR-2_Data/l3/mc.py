@@ -226,28 +226,7 @@ if __name__ == "__main__":
     dataset = Dataset.from_list(all_records)
     shuffled_ds = dataset.shuffle(seed=42)
     
-    
-    def statistics(all_records):
-       
-        lengths = [len(rec["input"] + rec["_response_algorithm1"]) for rec in all_records]
-        import numpy as np
 
-        percentiles = [0, 25, 50,60, 75, 85,95]            
-        quantile_values = np.percentile(lengths, percentiles)
-     
-        for p, v in zip(percentiles, quantile_values):
-            print(f"{p}th percentile: {v:.0f} characters")
-            
-    statistics(all_records)
-    # 2) 
-    split_idx = int(len(shuffled_ds) * 0.8)   # 80%  train
-
-    # 3) 
-    train_ds = shuffled_ds.select(range(split_idx))          # 0 .. split_idx-1
-    test_ds  = shuffled_ds.select(range(split_idx, len(shuffled_ds)))  # split_idx .. end
-
-    print(f"train : {len(train_ds)}, test : {len(test_ds)}")
-    dataset = DatasetDict({"train": train_ds,"test":test_ds})
 
     
    
