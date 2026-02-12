@@ -21,12 +21,14 @@ We release the codes, datasets, and trained graph reasoning LLMs in this project
 Our checkpoints and dataset are available at HuggingFace. You can directly download them according to the following links:
 
 **🤖 GraphR²-LLM**
-(Models)
+
+(Models ...)
 
 **📑 GraphR²-Benchmark**
 
 *Due to GitHub space limitations, the complete data and models will be made available for download via an alternative link after publication.*
 (*Some sample results are listed in [File](Eval/pipeline_result/Samples/))
+
 ## **Results** 
 ![Results](fig/result1.png)
 
