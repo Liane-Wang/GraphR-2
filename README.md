@@ -1,14 +1,14 @@
-# GraphR²: A Hierarchical Learning Framework for Generalizable Graph Reasoning in LLMs Driven by MPC Complexity Alignment
+# GraphR²:Complexity-Aligned Hierarchical Learning for Generalizable and Compositional Graph Reasoning
 
 Towards advancing LLMs’ ability to understand graph structures and generalize this reasoning ability to unseen graph tasks and real-world reasoning tasks.
 
-This paper proposed **GraphR²**: a hierarchical learning framework for generalizable graph reasoning in LLMs driven by massively parallel computations (MPC) complexity alignment. Specifically, we:
+1. We establish a theoretically grounded graph task stratification with a rigorous alignment from graph algorithmic complexity to corresponding tuning paradigms, offering theoretical guarantees for within-level generalization.
 
-1. Introduce a theoretically grounded taxonomy that enables LLMs to generalize across classes of graph tasks, thereby removing the need for task-specific fine-tuning; 
+2. Building on the complexity-aware alignment, we introduce a hierarchical training pipeline that progressively develops compositional graph reasoning.
 
-2. Propose a taxonomy-driven hierarchical learning pipeline that combines graph-specific supervised fine-tuning (SFT) and reinforcement learning (RL) to enhance compositional reasoning by leveraging algorithmic knowledge acquired from simpler classes; 
+3. We construct **GraphR$^2$- Benchmark**, an MDP-grounded graph reasoning benchmark with high-quality reasoning and reflective annotations.
 
-3. Introduce GraphR²-Data, a high-quality dataset with stepwise reasoning and reflective thinking annotations to advance LLMs’ complex reasoning capabilities on fundamental graph problems.
+4. We release our graph reasoning model, **GraphR$^2$- LLM**. Experiments confirm that our method enhances LLMs’ reasoning abilities on graph tasks and enables generalization to unseen graph tasks and real-world reasoning tasks.
 
 
 We release the codes, datasets, and trained graph reasoning LLMs in this project.
@@ -20,9 +20,9 @@ We release the codes, datasets, and trained graph reasoning LLMs in this project
 ## **Usage & Download**
 Our checkpoints and dataset are available at HuggingFace. You can directly download them according to the following links:
 
-**🤖 GraphR²-LLM (Models)**
-
-**📑 GraphR²-Data (Datasets)**
+**🤖 GraphR²-LLM**
+(Models)
+**📑 GraphR²-Benchmark**
 
 *Due to GitHub space limitations, the complete data and models will be made available for download via an alternative link after publication.*
 (*Some sample results are listed in [File](Eval/pipeline_result/Samples/))
@@ -52,10 +52,3 @@ python Eval/eva_aggregation.py  --input_dir ${inference_result_dir} --model_name
 ```
 *Please check details for inference and evaluation pipline in [README](Eval/READEME.md)*
 
-## **Your Own GraphR²-Data Generation**
-
-
-1. Set up Freebase database
-> Freebase database set up can refer to this [link](https://github.com/DataArcTech/ToG/tree/main/Freebase)
-2. Sampling your own subgraphs
-3. Running code for each graph algorithm in the file GraphR-2_Data 
