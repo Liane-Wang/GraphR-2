@@ -1,4 +1,4 @@
-# GraphR²:Complexity-Aligned Hierarchical Learning for Generalizable and Compositional Graph Reasoning
+# GraphR²: Complexity-Aligned Hierarchical Learning for Generalizable and Compositional Graph Reasoning
 
 Towards advancing LLMs’ ability to understand graph structures and generalize this reasoning ability to unseen graph tasks and real-world reasoning tasks.
 
@@ -15,7 +15,7 @@ We release the codes, datasets, and trained graph reasoning LLMs in this project
 
 ## **GraphR² Framework**
 
-![GraphR² Framework](fig/pipline.jpg)
+![GraphR² Framework](fig/pipline.png)
 
 ## **Usage & Download**
 Our checkpoints and dataset are available at HuggingFace. You can directly download them according to the following links:
