@@ -2,9 +2,9 @@
 
 Towards advancing LLMs’ ability to understand graph structures and generalize this reasoning ability to unseen graph tasks and real-world reasoning tasks.
 
-1. We establish a theoretically grounded graph task stratification with a rigorous alignment from graph algorithmic complexity to corresponding tuning paradigms, offering theoretical guarantees for within-level generalization.
+1. We establish a **theoretically grounded graph task stratification** with a **rigorous alignment** from graph algorithmic complexity to corresponding tuning paradigms, offering theoretical guarantees for within-level generalization.
 
-2. Building on the complexity-aware alignment, we introduce a hierarchical training pipeline that progressively develops compositional graph reasoning.
+2. Building on the complexity-aware alignment, we introduce a **hierarchical training pipeline** that progressively develops compositional graph reasoning.
 
 3. We construct **GraphR$^2$- Benchmark**, an MDP-grounded graph reasoning benchmark with high-quality reasoning and reflective annotations.
 
