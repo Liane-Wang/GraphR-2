@@ -1,0 +1,12 @@
+2026-10-14 16:35:40 - Task:mst, Test file:/data/user/lwang347/GraphR2_repo/Graph-R2-closed-source-eval/data/result/gpt-5.6-luna_100_per_task/default/API_Result_gpt-5.6-luna_mst_default.jsonl
+identifier:mst
+size pred_labels: 100
+identifier_count:100
+Invalid Extract Count:2
+ACC: 0.23
+metric:per_question_accuracy
+sample_count:100
+correct_count:23
+incorrect_count:77
+Duplicate Input Count:0
+

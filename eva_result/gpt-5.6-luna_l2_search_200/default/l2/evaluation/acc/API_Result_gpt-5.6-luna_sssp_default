@@ -1,0 +1,10 @@
+2026-10-14 15:59:04 - L2 task Type:sssp Test file:/data/user/lwang347/GraphR2_repo/Graph-R2-closed-source-eval/data/result/gpt-5.6-luna_l2_search_200/default/API_Result_gpt-5.6-luna_sssp_default.jsonl
+metric:per_question_exact_match
+sample_count:100
+exact_match_count:67
+incorrect_count:33
+exact_match_accuracy:0.670000
+ACC:0.670000
+valid_count:100, invalid_count:0
+Duplicate Input Count:0
+Per-sample results:/data/user/lwang347/GraphR2_repo/Graph-R2-closed-source-eval/data/eva_result/gpt-5.6-luna_l2_search_200/default/l2/evaluation/per_sample_API_Result_gpt-5.6-luna_sssp_default.csv

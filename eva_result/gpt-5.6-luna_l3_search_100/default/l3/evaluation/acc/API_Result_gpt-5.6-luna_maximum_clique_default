@@ -1,0 +1,11 @@
+2026-10-14 15:33:44 - Result saved to /data/user/lwang347/GraphR2_repo/Graph-R2-closed-source-eval/data/eva_result/gpt-5.6-luna_l3_search_100/default/l3/evaluation/detail_maximum_clique_results_API_Result_gpt-5.6-luna_maximum_clique_default.jsonl
+L3 task:maximum_clique
+metric:per_question_exact_match
+sample_count:50
+exact_match_count:44
+incorrect_count:6
+exact_match_accuracy:0.880000
+ACC:0.880000
+valid_count:50, invalid_count:0
+Duplicate Input Count:0
+Per-sample results:/data/user/lwang347/GraphR2_repo/Graph-R2-closed-source-eval/data/eva_result/gpt-5.6-luna_l3_search_100/default/l3/evaluation/per_sample_API_Result_gpt-5.6-luna_maximum_clique_default.csv

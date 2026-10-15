@@ -1,0 +1,11 @@
+2026-10-14 16:35:40 - Result saved to /data/user/lwang347/GraphR2_repo/Graph-R2-closed-source-eval/data/eva_result/gpt-5.6-luna_100_per_task/default/l3/evaluation/detail_minimum_vertex_cover_results_API_Result_gpt-5.6-luna_minimum_vertex_cover_default.jsonl
+L3 task:minimum_vertex_cover
+metric:per_question_exact_match
+sample_count:100
+exact_match_count:70
+incorrect_count:30
+exact_match_accuracy:0.700000
+ACC:0.700000
+valid_count:99, invalid_count:1
+Duplicate Input Count:0
+Per-sample results:/data/user/lwang347/GraphR2_repo/Graph-R2-closed-source-eval/data/eva_result/gpt-5.6-luna_100_per_task/default/l3/evaluation/per_sample_API_Result_gpt-5.6-luna_minimum_vertex_cover_default.csv
